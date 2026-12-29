@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>McDonough × EY Datathon: Hayeon Do</title>
+
+<meta name="description" content="How a four-person Georgetown team combined public health, census and air quality data to win first place at the McDonough and EY Datathon.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="McDonough × EY Datathon: Hayeon Do"><meta property="og:description" content="How a four-person Georgetown team combined public health, census and air quality data to win first place at the McDonough and EY Datathon.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="t-sun">
+<a class="skip" href="#main">Skip to content</a>
+<div class="on-green"><header class="wrap top"><a href="index.html"><b>Hayeon Do</b></a><nav aria-label="Main"><a href="index.html#work">Work</a><a class="opt" href="index.html#about">About me</a><a class="opt" href="index.html#more">Experience</a><a href="resume.html">Résumé</a><a href="index.html#contact">Contact</a></nav></header>
+<div class="wrap chead"><h1>Does more preventive care mean less chronic disease?</h1><p>Our team of four had public data on health, income and air quality for counties across the US, and a short time to say something useful with it.</p></div></div>
+<main id="main">
+<div class="wrap"><dl class="facts"><div><dt>Role</dt><dd>One of four. Helped with the workflows, and presented</dd></div><div><dt>When</dt><dd>March 2026</dd></div><div><dt>Result</dt><dd>First place</dd></div></dl>
+<section class="body"><h2>The problem</h2><div><p>The files covered different years and wrote county codes in different ways. Join them as they are and some counties quietly disappear.</p><div class="narrow" style="margin-top:26px"><section class="model join" id="join" aria-labelledby="jh"><h2 id="jh">Why won’t these files join?</h2>
+<p>Both files list the same five counties. One lost the zero at the front of its codes, so those rows don’t match.</p>
+<div class="tabs" role="group" aria-label="Census codes"><button type="button" aria-pressed="true">As delivered</button><button type="button" aria-pressed="false">Fixed</button></div>
+<p class="cnt" aria-live="polite"></p>
+<table><thead><tr><th>County</th><th>Health file</th><th>Census file</th><th>Result</th></tr></thead><tbody></tbody></table>
+<p class="small">A five-row example of the real problem. The fix is the one our team used in Alteryx.</p></section></div></div></section>
+<section class="body"><h2>The fix</h2><div><p>Our team built Alteryx workflows that cleaned the files, matched them by county, and joined them into one dataset. I helped with them. This rule put the missing zeros back:</p><p><code>Right("00000" + ToString([GEOID]), 5)</code></p><ul><li>Corrected mislabeled years and state names before joining.</li><li>Removed rows that weren’t counties.</li><li>Renamed coded variables so teammates could read them.</li></ul><figure><img src="img/ey-flow.jpg" alt="Alteryx workflow in four steps joining health, county, social and air quality data" loading="lazy"><figcaption>Four steps, from raw files to one dataset</figcaption></figure></div></section>
+<section class="body"><h2>Making it comparable</h2><div><p>We averaged five measures, such as checkups and health insurance, into a prevention score, and six conditions into a chronic disease score. That let us compare states side by side.</p><figure><img src="img/ey-score.jpg" alt="Alteryx workflow that calculates prevention and chronic disease scores by state" loading="lazy"><figcaption>The scoring workflow</figcaption></figure></div></section>
+<section class="body"><h2>What we found</h2><div><p class="big">States with high prevention scores didn’t always have less disease.</p><table class="also st"><thead><tr><th>State</th><th>Prevention score</th><th>Chronic disease score</th></tr></thead><tbody><tr><td>Rhode Island</td><td>61.6</td><td>8.4</td></tr><tr><td>South Carolina</td><td>60.6</td><td>11.6</td></tr><tr><td>Mississippi</td><td>58.6</td><td>13.2</td></tr></tbody></table><p class="small" style="margin-top:12px">Higher prevention is better. Higher chronic disease is worse.</p></div></section>
+<section class="body"><h2>What we suggested</h2><div><p>Put more attention on what sits behind the disease, such as poverty and access to healthy food, and fund states by how their health is changing as well as how many people get screened.</p><p>These are patterns across states. They don’t prove what causes what, so our next step would be to look county by county.</p></div></section>
+<section class="body"><h2>The team</h2><div><figure><img src="img/ey-talk.jpg" alt="Hayeon speaking at the McDonough and EY Datathon" loading="lazy"><figcaption>Presenting what we found</figcaption></figure><figure><img src="img/ey-check.jpg" alt="The team holding the first-place check" loading="lazy"><figcaption>Four of us shared the analysis, the story and the prize.</figcaption></figure></div></section>
+<nav class="next" aria-label="More work"><a href="index.html#work">All work</a><a href="rmp.html">Next: RMP 2.0</a></nav></div>
+</main>
+<footer><div class="wrap"><span>Hayeon Do, Washington, DC</span><span><a href="mailto:hd415@georgetown.edu">hd415@georgetown.edu</a></span><span><a href="https://www.linkedin.com/in/hayeon-do-130b32380">LinkedIn</a></span></div></footer>
+<script src="join.js"></script><script src="motion.js"></script>
+</body>
+</html>

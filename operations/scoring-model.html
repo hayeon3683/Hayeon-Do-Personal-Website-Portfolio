@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Investor scoring model: Hayeon Do</title>
+
+<meta name="description" content="A database and scoring model Hayeon Do built in Excel for a startup accelerator, with a working version using fictional investors.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Investor scoring model: Hayeon Do"><meta property="og:description" content="A database and scoring model Hayeon Do built in Excel for a startup accelerator, with a working version using fictional investors.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="t-green">
+<a class="skip" href="#main">Skip to content</a>
+<div class="on-green"><header class="wrap top"><a href="index.html"><b>Hayeon Do</b></a><nav aria-label="Main"><a href="index.html#work">Work</a><a class="opt" href="index.html#about">About me</a><a class="opt" href="index.html#more">Experience</a><a href="resume.html">Résumé</a><a href="index.html#contact">Contact</a></nav></header>
+<div class="wrap chead fig"><div><h1>How do you make a judgment call consistent?</h1><p>Our client was a startup accelerator. Its investor information was scattered, and matching depended on who you asked. I built the workbook that ranks who a founder should call first.</p></div><div id="sieve"></div></div></div>
+<main id="main">
+<div class="wrap"><dl class="facts"><div><dt>Role</dt><dd>Business analyst. I built the Excel model</dd></div><div><dt>When</dt><dd>Fall 2026, with TAMID Consulting</dd></div><div><dt>Tools</dt><dd>Excel, SUMPRODUCT, conditional formatting</dd></div></dl>
+<section class="body"><h2>Try it</h2><div><div class="narrow"><section class="model" id="model" aria-labelledby="mh"><h2 id="mh">Change what matters, and the list re-sorts</h2><p>Each slider sets how much a factor counts. The best fit is at the top. Investors are made up.</p><div class="weights" role="group" aria-label="What matters most"></div><ol class="rank" aria-live="polite"></ol><div class="mfoot"><span class="small">Columns follow the order above. These investors are fictional.</span><button type="button">Reset weights</button></div></section></div></div></section>
+<section class="body"><h2>How it scores</h2><div><p>Each investor gets a rating from 1 to 5 on five factors: check size, stage, sector, geography and relevant experience. Each rating is multiplied by its weight, added up, and converted to a score out of 10.</p><figure><img src="img/scoring-formula.jpg" alt="Excel sheet showing the five weights and the SUMPRODUCT formula" loading="lazy"><figcaption>The formula in the original workbook, cropped to leave out investor details</figcaption></figure></div></section>
+<section class="body"><h2>Rules for the hard cases</h2><div><ul><li><strong>Unknown is not a low score.</strong> If a rating is missing, the investor isn’t scored. Otherwise a gap in our research would look like a bad match.</li><li><strong>A high score can still be a no.</strong> If an investor rules out a sector or region, that goes in the notes even when the total looks good.</li><li><strong>Knowing someone isn’t fit.</strong> Existing relationships are tracked separately, because they help with outreach and say nothing about whether the money matches.</li><li><strong>The weights are editable.</strong> The client’s priorities will change, and the model shouldn’t need me when they do.</li></ul></div></section>
+<section class="body"><h2>Where else it works</h2><div><p>The same structure fits any queue that people sort by hand: which case to review first, which supplier to call, which request to escalate. The factors change. The need for clear rules, visible gaps and a score someone can question stays the same.</p></div></section>
+<section class="body"><h2>Presenting it</h2><div><figure><img src="img/scoring-talk.jpg" alt="Hayeon presenting the investor model with her four teammates" loading="lazy"><figcaption>Presenting with my TAMID team. The rating guide on screen is blurred because it belongs to the client.</figcaption></figure></div></section>
+<nav class="next" aria-label="More work"><a href="index.html#work">All work</a><a href="oceans-halo.html">Next: Ocean’s Halo</a></nav></div>
+</main>
+<footer><div class="wrap"><span>Hayeon Do, Washington, DC</span><span><a href="mailto:hd415@georgetown.edu">hd415@georgetown.edu</a></span><span><a href="https://www.linkedin.com/in/hayeon-do-130b32380">LinkedIn</a></span></div></footer>
+<script src="model.js"></script><script src="sieve.js"></script><script src="motion.js"></script>
+</body>
+</html>
