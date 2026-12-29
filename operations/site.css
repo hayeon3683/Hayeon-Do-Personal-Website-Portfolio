@@ -261,3 +261,6 @@ code{font:.92em/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--mist)
 .week{list-style:none;margin:0;padding:0}.week li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 24px;padding:15px 0;border-top:1px solid var(--rule)}.week li:last-child{border-bottom:1px solid var(--rule)}
 @media(max-width:600px){.week li{grid-template-columns:minmax(0,1fr)}}
 .body .nums+p,.body p+.nums{margin-top:26px}
+
+@media(min-width:901px){.hi .lead{width:33vw;max-width:36rem;top:clamp(0px,1.4vh,14px);font-size:clamp(1rem,1.3vw,1.4rem);line-height:1.38}.word{margin-top:.04em}}
+@media(min-width:901px) and (max-aspect-ratio:3/2){.word{margin-top:.34em}}
