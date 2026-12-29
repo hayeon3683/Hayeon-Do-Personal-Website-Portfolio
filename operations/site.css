@@ -264,3 +264,5 @@ code{font:.92em/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--mist)
 
 @media(min-width:901px){.hi .lead{width:33vw;max-width:36rem;top:clamp(0px,1.4vh,14px);font-size:clamp(1rem,1.3vw,1.4rem);line-height:1.38}.word{margin-top:.04em}}
 @media(min-width:901px) and (max-aspect-ratio:3/2){.word{margin-top:.34em}}
+@media(min-width:901px) and (max-width:1199px) and (min-aspect-ratio:3/2){.hi .lead{width:36vw}.word{margin-top:.14em;font-size:min(18vw,36svh)}}
+@media(min-width:1200px) and (min-aspect-ratio:19/10){.word{font-size:min(19.4vw,37svh)}}
